@@ -1,0 +1,19 @@
+.bg-homepage {
+    background-color: rgba(18, 18, 18, 0.4);
+}
+
+.bg-homepageD {
+    background-color: #121212;
+}
+
+.header {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7)), url(/Media/header.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.header-2 {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7)), url(/Media/header_2.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
